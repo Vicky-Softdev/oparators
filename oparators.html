@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      margin: 0;
+      background-color: skyblue;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 20px;
+      min-height: 100vh;
+    }
+    h1:hover{
+    color: darkblue;
+    transform: translateY(-10px);
+    transition: 1s;
+    }
+    .container{
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 20px;
+      width: 90%;
+      max-width: 1100px;
+    }
+    .card{
+      background-color: white;
+      border-radius: 10px;
+      padding: 10px;
+      border: 3px solid #333;
+      text-align: center;
+    }
+    .card:hover{
+      transform: translateY(-6px);
+      transition: 0.2s;
+    }
+    .card h3{
+      color:blue
+    }
+    button{
+      background-color: #0077ff;
+      border: nobe;
+      color: white;
+      padding: 8px 15px;
+      margin-top: 10px;
+      transition: 0.3s;
+      border-radius: 5px;
+    }
+    button:hover{
+      background-color:black;
+    }
+    p{
+      font-weight: bold;
+    }
+    .result{
+       margin-top: 10px;
+       background: #eef;
+       padding: 10px;
+       border-radius: 5px;
+       font-weight: bold;
+       color: #222;
+    }
+
+    
+  </style>
+</head>
+<body>
+  <h1>JAVASCRIPT DATA TYPES WITH EXAMPLES</h1>
+  <div class="container">
+    <div class="card">
+      <h3>1️⃣ String</h3>
+      <p>Used for text data. </p>
+      <button onclick="showString()">Show Examples</button>
+      <div class="result" id="stringResult"></div> 
+    </div>
+
+    <div class="card">
+      <h3>2️⃣ Number</h3>
+      <p>Used for numeric data. </p>
+      <button onclick="showNumber()">Show Examples</button>
+      <div class="result" id="numberResult"></div> 
+    </div>
+
+    <div class="card">
+      <h3>3️⃣ Boolean</h3>
+      <p>Represent true or false </p>
+      <button onclick="showBoolean()">Show Examples</button>
+      <div class="result" id="booleanResult"></div> 
+    </div>
+
+    <div class="card">
+      <h3>4️⃣ Undefined</h3>
+      <p>Used for text data. </p>
+      <button onclick="showSUndefined()">Show Examples</button>
+      <div class="result" id="undefinedResult"></div> 
+    </div>
+
+    <div class="card">
+      <h3>5️⃣ Null</h3>
+      <p>Used for text data. </p>
+      <button onclick="showNull()">Show Examples</button>
+      <div class="result" id="nullResult"></div> 
+    </div>
+  </div>
+   <script>
+    function showString() {
+      let name = "Vicky";
+      document.getElementById("stringResult").innerText = "Value: " + name + " | Type: " + typeof name;
+    }
+
+    function showNumber() {
+      let age = 25;
+      document.getElementById("numberResult").innerText = "Value: " + age +"| Type: " + typeof age;
+    }
+
+    function showBoolean() {
+      let isStudent = true;
+      document.getElementById("booleanResult").innerText = "Value:" +  isStudent +"|Type:"+ typeof isStudent;   }
+
+    function showUndefined() {
+      let address;
+      document.getElementById("undefinedResult").innerText ="Value:"+ addres + "|Type:" + typeof addres;
+    }
+
+    function showNull() {
+      let score = null;
+      document.getElementById("nullResult").innerText = "Value:"+score+"|Type:"+ typeof score;
+    };
+    </script>
+</body>
+</html>
